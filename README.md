@@ -38,3 +38,14 @@ This repository describes the types of Canva design work I do and how I approach
 ## Contact
 
 Interested in Canva design for your social media? Connect with Muhammad Arsalan on GitHub: [@muhammadarsalan73](https://github.com/muhammadarsalan73)
+
+
+## Portfolio Gallery
+
+Examples of my Canva design work:
+
+![Canva design example 1](images/ffe3528e92f005f38f41ab5da3842f2144a1378eec377aaa1dfacbcb57ca7400.jpg)
+
+![Canva design example 2](images/fed81a1242b68007beac5ff5dabc48262c33d5304c72690db2df838e36157a5d.jpg)
+
+![Canva design example 3](images/f603cb920baca9646372ee8c415dd644ed217836bcdf54aa7d7faa426cc7b894.jpg)
