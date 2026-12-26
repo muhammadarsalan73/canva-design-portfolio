@@ -63,3 +63,25 @@ Examples of my Canva design work:
 ![Canva design example 9](images/8e5ec78d5ee737ba5398ad8b537748c3e812762d28ef6bdbf9feb80e8986d04d.jpg)
 
 ![Canva design example 10](images/68f5e4e651e750d374633e1f086ca1d3edb139f70b7e44b5b6936dce7672e612.jpg)
+
+
+## Canva Links
+
+Links to my Canva designs. Note: links ending in `/edit` may allow editing, so please view them without making changes.
+
+- [Canva design 1](https://www.canva.com/design/DAG9t1R3CpA/2pdbLcVa9OO1sMo8gy7GPw/edit)
+- [Canva design 2](https://www.canva.com/design/DAG9zJQDbZw/vFP6wSvo1A4DZvZw57Ag_w/edit)
+- [Canva design 3](https://www.canva.com/design/DAG91QDOoao/7fBjd8KLgUqM53su4EkQ7A/edit)
+- [Canva design 4](https://www.canva.com/design/DAG97HB2Z50/AR-Vac9u7Or1OGBdkqTVxw/edit)
+- [Canva design 5](https://www.canva.com/design/DAG-NRuZw0I/NC_1Znr4PGGTZ_okVEEcdQ/edit)
+- [Canva design 6](https://www.canva.com/design/DAG-LJITKA8/Zct7s6ZsFJ1hk1NAr7sb3Q/edit)
+- [Canva design 7](https://www.canva.com/design/DAHEGDPFxnI/Hc1tqhupap1aMod6KJvvYQ/edit)
+- [Canva design 8](https://www.canva.com/design/DAHELLJziqg/ZkqL2sq3ljL9FI5d3HiNkQ/edit)
+- [Canva design 9](https://canva.link/b20lh7siyz50anc)
+- [Canva design 10](https://canva.link/n28odqbsoi0zzic)
+- [Canva design 11](https://canva.link/v60o1guifij8wld)
+- [Canva design 12](https://canva.link/wmd37rqde5qcwbt)
+- [Canva design 13](https://canva.link/7c9i0wbssdoksg9)
+- [Canva design 14](https://canva.link/uv1l6i2yaqgjalf)
+- [Canva design 15](https://canva.link/5jbxzmkh35qyoul)
+- [Canva design 16](https://canva.link/k8f1vvyav966g67)
